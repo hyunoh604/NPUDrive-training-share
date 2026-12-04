@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+datasets/
+runs/
+artifacts/
+*.pt
+*.pth
+*.onnx
+*.tar
+*.tar.gz
+*.zip
+*:Zone.Identifier
