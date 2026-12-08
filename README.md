@@ -68,4 +68,4 @@ python3 ./zonal_app_vssn.py \
   --joystick-x-sign 1
 ```
 
-D3-G에서 `aig_json=OK`가 표시되고, 수동 주행 중 D3-G와 AI-G의 `speed=`가 ETS2 계기판과 함께 변하는지 확인합니다. 이후 RP2040의 AUTO를 켜고 저속에서 조향이 들어오는지 확인합니다.
+D3-G에서 `aig_json=OK`가 표시되고, 수동 주행 중 D3-G와 AI-G의 `speed=`가 ETS2 계기판과 함께 변하는지 확인합니다. 이후 RP2040의 AUTO를 켜고 저속에서 조향이 들어오는지 확인합니다
