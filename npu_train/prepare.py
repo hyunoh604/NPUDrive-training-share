@@ -33,14 +33,29 @@ def read_labels(archive):
                 with tar.extractfile(member) as source:
                     content = source.read().decode("utf-8-sig")
                 with io.StringIO(content, newline="") as stream:
-                    reader = csv.DictReader(stream)
-                    required = set(FIELDS) - {"image_path"} | {"frame_path", "collect_on"}
-                    if missing := required - set(reader.fieldnames or ()):
-                        raise ValueError(f"{archive}: missing columns {sorted(missing)}")
-                    sessions.append((path.parent, list(reader)))
+                    sessions.append((path.parent, read_csv_labels(stream, archive)))
     if not sessions:
         raise ValueError(f"{archive}: raw/label.csv not found")
     return sessions
+
+
+def read_csv_labels(stream, source):
+    reader = csv.DictReader(stream)
+    required = set(FIELDS) - {"image_path"} | {"frame_path", "collect_on"}
+    if missing := required - set(reader.fieldnames or ()):
+        raise ValueError(f"{source}: missing columns {sorted(missing)}")
+    return list(reader)
+
+
+def copy_selected(directory, root, selected):
+    for relative, row in selected.items():
+        source = (directory / relative).resolve()
+        if not source.is_relative_to(directory) or not source.is_file():
+            raise ValueError(f"Missing or invalid frame path: {source}")
+        destination = root / row["image_path"]
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        with source.open("rb") as src, destination.open("xb") as dst:
+            shutil.copyfileobj(src, dst)
 
 
 def select_frames(archive, sessions, split_map, exclusions, fps, max_match, seen, counts):
@@ -127,13 +142,21 @@ def prepare(args):
     seen = {}
     counts = Counter()
     job = []
-    for archive in args.archives:
+    for archive in args.archives or []:
         if "do_not_train" in archive.name.lower():
             raise ValueError(f"Excluded archive: {archive.name}")
         selected = select_frames(archive, read_labels(archive), split_map, exclusions,
                                  args.fps, args.match_ms, seen, counts)
-        job.append((archive, selected))
-    rows = [r for _, selected in job for r in selected.values()]
+        job.append((unpack_selected, archive, selected))
+    for directory in args.session_dirs or []:
+        directory = directory.resolve()
+        manifest = directory / "raw" / "label.csv"
+        with manifest.open(encoding="utf-8-sig", newline="") as stream:
+            sessions = [(PurePosixPath("raw"), read_csv_labels(stream, manifest))]
+        selected = select_frames(directory, sessions, split_map, exclusions,
+                                 args.fps, args.match_ms, seen, counts)
+        job.append((copy_selected, directory, selected))
+    rows = [r for _, _, selected in job for r in selected.values()]
     splits = Counter(r["split"] for r in rows)
     required_splits = SPLITS[:2] if args.allow_no_test else SPLITS
     if any(not splits.get(split) for split in required_splits):
@@ -142,8 +165,8 @@ def prepare(args):
     with tempfile.TemporaryDirectory(dir=args.out.parent, prefix=".prepare-") as temp:
         staging = Path(temp) / "dataset"
         staging.mkdir()
-        for archive, selected in job:
-            unpack_selected(archive, staging, selected)
+        for extract, source, selected in job:
+            extract(source, staging, selected)
         for key in ("labels", *(split for split in SPLITS if splits[split])):
             with (staging / f"{key}.csv").open("w", encoding="utf-8", newline="") as stream:
                 writer = csv.DictWriter(stream, fieldnames=FIELDS, extrasaction="ignore")
@@ -158,7 +181,8 @@ def prepare(args):
                 "steer_lt-20" if y < -20 else "steer_gt20" if y > 20 else "steer_center",
                 "speed_lt40" if speed < 40 else "speed_40_60" if speed < 60 else "speed_ge60",
             ])
-        report = {"archives": [a.name for a, _ in job], "counts": dict(counts),
+        report = {"archives": [a.name for a in args.archives or []],
+                  "session_dirs": [d.name for d in args.session_dirs or []], "counts": dict(counts),
                   "split_counts": {split: splits[split] for split in SPLITS},
                   "sessions": by_session, "target_fps": args.fps, "max_match_ms": args.match_ms}
         (staging / "dataset_report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")

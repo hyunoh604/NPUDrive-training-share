@@ -58,6 +58,9 @@ class SteeringDataset(Dataset):
             rows = list(reader)
         self.sessions = set()
         self.paths = set()
+        self.blocks = set()
+        self.block_times = defaultdict(list)
+        self.unblocked_sessions = set()
         groups = defaultdict(list)
         for row in rows:
             session = row["session_id"].strip()
@@ -78,8 +81,14 @@ class SteeringDataset(Dataset):
             episode = row.get("episode_id", "").strip()
             if kind == "recovery" and not episode and (cfg["offset_frames"] or cfg["common_margin"]):
                 raise ValueError(f"{manifest}: recovery offset requires episode_id")
-            timestamp = finite(row, "frame_ts_ms") if cfg["offset_frames"] or cfg["common_margin"] else 0
-            groups[(session, kind, episode)].append((timestamp, path, speed, target, kind))
+            block = row.get("split_block", "")
+            timestamp = finite(row, "frame_ts_ms") if block or cfg["offset_frames"] or cfg["common_margin"] else 0
+            if block:
+                self.blocks.add((session, block))
+                self.block_times[session].append(timestamp)
+            else:
+                self.unblocked_sessions.add(session)
+            groups[(session, block, kind, episode)].append((timestamp, path, speed, target, kind))
         self.records = []
         offset = cfg["offset_frames"]
         margin = max(abs(offset), cfg["common_margin"])
@@ -114,5 +123,14 @@ class SteeringDataset(Dataset):
 def check_splits(datasets):
     for i, left in enumerate(datasets):
         for right in datasets[i + 1:]:
-            if left.sessions & right.sessions or left.paths & right.paths:
-                raise ValueError(f"Session or image overlap between {left.split} and {right.split}")
+            if left.paths & right.paths or left.blocks & right.blocks:
+                raise ValueError(f"Block or image overlap between {left.split} and {right.split}")
+            for session in left.sessions & right.sessions:
+                left_times = left.block_times[session]
+                right_times = right.block_times[session]
+                if session in left.unblocked_sessions or session in right.unblocked_sessions:
+                    raise ValueError(f"Session overlap without block assignments: {session}")
+                tagged = sorted([(t, 0) for t in left_times] + [(t, 1) for t in right_times])
+                if any(b - a < 1500 for (a, side_a), (b, side_b) in zip(tagged, tagged[1:])
+                       if side_a != side_b):
+                    raise ValueError(f"Split blocks are less than 1.5 seconds apart: {session}")

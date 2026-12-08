@@ -60,6 +60,8 @@ def train(args):
             cfg[key] = getattr(args, key)
     if args.cache_road_images:
         cfg["cache_road_images"] = True
+    if args.log_every < 0:
+        raise ValueError("--log-every cannot be negative")
     if (cfg["epochs"] < 1 or cfg["common_margin"] < 0 or cfg["max_gap_ms"] <= 0
             or min(cfg["curve_weight"], cfg["recovery_weight"]) <= 0):
         raise ValueError("Invalid epoch count, margin or max gap")
@@ -81,13 +83,14 @@ def train(args):
     scaler = torch.amp.GradScaler("cuda", enabled=amp)
     args.out.mkdir(parents=True, exist_ok=False)
     write_json(args.out / "config.json", cfg)
-    print("device", device, "samples", {ds.split: len(ds) for ds in datasets})
+    print("device", device, "samples", {ds.split: len(ds) for ds in datasets}, flush=True)
     best = float("inf")
     history = []
     for epoch in range(1, cfg["epochs"] + 1):
         model.train()
         total = 0.0
-        for images, labels, kinds, _ in training:
+        samples = 0
+        for step, (images, labels, kinds, _) in enumerate(training, 1):
             images, labels = images.to(device), labels.to(device)
             opt.zero_grad(set_to_none=True)
             with torch.autocast(device_type=device.type, enabled=amp):
@@ -103,9 +106,15 @@ def train(args):
             scaler.step(opt)
             scaler.update()
             total += float(loss.detach()) * len(images)
+            samples += len(images)
+            if args.log_every and step % args.log_every == 0:
+                print(f"epoch {epoch:02d}/{cfg['epochs']}  batch {step}/{len(training)}  "
+                      f"running_train_loss={total / samples:.4f}", flush=True)
         metrics = score(model, validation, device, cfg)
         record = {"epoch": epoch, "train_loss": total / len(train_data), "val": metrics, "lr": opt.param_groups[0]["lr"]}
-        print(json.dumps(record), flush=True)
+        print(f"epoch {epoch:02d}/{cfg['epochs']}  train_loss={record['train_loss']:.4f}  "
+              f"val_MAE={metrics['all']['mae']:.4f}  val_RMSE={metrics['all']['rmse']:.4f}  "
+              f"lr={record['lr']:.6g}", flush=True)
         history.append(record)
         write_json(args.out / "history.json", history)
         schedule.step()
@@ -178,7 +187,10 @@ def main():
     sub = parser.add_subparsers(dest="command", required=True)
     prepare_parser = sub.add_parser("prepare")
     prepare_parser.set_defaults(handler=prepare)
-    prepare_parser.add_argument("--archives", nargs="+", type=Path, required=True)
+    inputs = prepare_parser.add_mutually_exclusive_group(required=True)
+    inputs.add_argument("--archives", nargs="+", type=Path)
+    inputs.add_argument("--session-dirs", nargs="+", type=Path,
+                        help="Extracted session directories containing raw/label.csv")
     prepare_parser.add_argument("--splits", type=Path)
     prepare_parser.add_argument("--allow-no-test", action="store_true")
     prepare_parser.add_argument("--exclude", type=Path)
@@ -200,6 +212,8 @@ def main():
             p.add_argument("--model", choices=["roi", "speed"])
             p.add_argument("--device")
             p.add_argument("--epochs", type=int)
+            p.add_argument("--log-every", type=int, default=0,
+                           help="Print running training loss every N batches (0 disables batch logs)")
             p.add_argument("--offset-frames", type=int)
             p.add_argument("--common-margin", type=int)
             p.add_argument("--curve-weight", type=float)

@@ -1,0 +1,8 @@
+{
+  "train_curve_pilot_03": "train",
+  "train_curve_pilot_03_002": "train",
+  "train_curve_pilot_04_001": "val",
+  "train_curve_pilot_05": "train",
+  "train_curve_pilot_06": "train",
+  "train_curve_pilot_07": "test"
+}

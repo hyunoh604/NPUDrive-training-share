@@ -7,9 +7,11 @@ datasets/
 runs/
 artifacts/
 *.pt
+!/dave2-dec08-e04.pt
 *.pth
 *.onnx
 *.tar
+!/dave2-dec08-e04-aig.tar
 *.tar.gz
 *.zip
 *:Zone.Identifier
