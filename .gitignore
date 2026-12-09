@@ -12,6 +12,7 @@ artifacts/
 *.onnx
 *.tar
 !/dave2-dec08-e04-aig.tar
+!/dave2-normal-mild7-gpu-v1.tar
 *.tar.gz
 *.zip
 *:Zone.Identifier

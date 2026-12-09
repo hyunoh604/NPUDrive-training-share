@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "description": "Straight lane recovery capture metadata; raw 1280x720 JPEG is cropped during training preparation",
+  "camera": {"raw_width": 1280, "raw_height": 720},
+  "roi": {"x": 170, "y": 360, "width": 940, "height": 310},
+  "dave2_input": {
+    "width": 200, "height": 66, "channels": 3,
+    "format": "RGB", "layout": "NCHW",
+    "dtype": "float32", "range": "0_1"
+  },
+  "speed": {
+    "enabled": true, "type": "top_four_rows_center_out",
+    "min": 0.0, "max": 120.0,
+    "rows": [0, 1, 2, 3],
+    "background": 64, "foreground": 192
+  },
+  "label_x": {"min": -127.0, "max": 127.0, "negative": "left", "positive": "right"}
+}

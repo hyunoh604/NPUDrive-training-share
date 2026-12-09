@@ -47,15 +47,27 @@ def read_csv_labels(stream, source):
     return list(reader)
 
 
-def copy_selected(directory, root, selected):
+def store_image(source, destination, road_png):
+    if road_png:
+        from PIL import Image
+        from .data import load_road
+
+        with destination.open("xb") as stream:
+            Image.fromarray(load_road(source)).save(stream, format="PNG", compress_level=1)
+    else:
+        with destination.open("xb") as stream:
+            shutil.copyfileobj(source, stream)
+
+
+def copy_selected(directory, root, selected, road_png):
     for relative, row in selected.items():
         source = (directory / relative).resolve()
         if not source.is_relative_to(directory) or not source.is_file():
             raise ValueError(f"Missing or invalid frame path: {source}")
         destination = root / row["image_path"]
         destination.parent.mkdir(parents=True, exist_ok=True)
-        with source.open("rb") as src, destination.open("xb") as dst:
-            shutil.copyfileobj(src, dst)
+        with source.open("rb") as stream:
+            store_image(stream, destination, road_png)
 
 
 def select_frames(archive, sessions, split_map, exclusions, fps, max_match, seen, counts):
@@ -112,7 +124,7 @@ def select_frames(archive, sessions, split_map, exclusions, fps, max_match, seen
     return chosen
 
 
-def unpack_selected(archive, root, selected):
+def unpack_selected(archive, root, selected, road_png):
     missing = set(selected)
     with tarfile.open(archive, "r|*") as tar:
         for member in tar:
@@ -125,8 +137,8 @@ def unpack_selected(archive, root, selected):
                 raise ValueError(f"{archive}: duplicate frame {name}")
             path = root / selected[name]["image_path"]
             path.parent.mkdir(parents=True, exist_ok=True)
-            with tar.extractfile(member) as source, path.open("xb") as destination:
-                shutil.copyfileobj(source, destination)
+            with tar.extractfile(member) as source:
+                store_image(source, path, road_png)
             missing.remove(name)
     if missing:
         raise ValueError(f"{archive}: {len(missing)} referenced images missing; example {next(iter(missing))}")
@@ -157,6 +169,9 @@ def prepare(args):
                                  args.fps, args.match_ms, seen, counts)
         job.append((copy_selected, directory, selected))
     rows = [r for _, _, selected in job for r in selected.values()]
+    if args.road_png:
+        for row in rows:
+            row["image_path"] = str(Path(row["image_path"]).with_suffix(".png"))
     splits = Counter(r["split"] for r in rows)
     required_splits = SPLITS[:2] if args.allow_no_test else SPLITS
     if any(not splits.get(split) for split in required_splits):
@@ -166,7 +181,7 @@ def prepare(args):
         staging = Path(temp) / "dataset"
         staging.mkdir()
         for extract, source, selected in job:
-            extract(source, staging, selected)
+            extract(source, staging, selected, args.road_png)
         for key in ("labels", *(split for split in SPLITS if splits[split])):
             with (staging / f"{key}.csv").open("w", encoding="utf-8", newline="") as stream:
                 writer = csv.DictWriter(stream, fieldnames=FIELDS, extrasaction="ignore")
@@ -184,7 +199,8 @@ def prepare(args):
         report = {"archives": [a.name for a in args.archives or []],
                   "session_dirs": [d.name for d in args.session_dirs or []], "counts": dict(counts),
                   "split_counts": {split: splits[split] for split in SPLITS},
-                  "sessions": by_session, "target_fps": args.fps, "max_match_ms": args.match_ms}
+                  "sessions": by_session, "target_fps": args.fps, "max_match_ms": args.match_ms,
+                  "road_png": args.road_png}
         (staging / "dataset_report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
         staging.rename(args.out)
     print(json.dumps(report, indent=2))

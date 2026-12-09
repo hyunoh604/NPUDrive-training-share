@@ -1,0 +1,36 @@
+{
+  "base_csv_sha256": "4a1a9def3edc2f1d489a45aea6ce9b6b1aabe5151beec2a115c4781cae9acf00",
+  "recovery_csv_sha256": "012cc3c5339a7342a38e531fc590f35774999393e02472ea60dc41bbf328e8e9",
+  "original_recovery_frames": 3143,
+  "normal_train": 10337,
+  "recovery_train": 2401,
+  "recovery_val": 528,
+  "train_episodes": 67,
+  "validation_episodes": [
+    "straight_train_recovery_01_ep0005",
+    "straight_train_recovery_01_ep0006",
+    "straight_train_recovery_01_ep0007",
+    "straight_train_recovery_01_ep0017",
+    "straight_train_recovery_01_ep0031",
+    "straight_train_recovery_01_ep0032",
+    "straight_train_recovery_01_ep0033",
+    "straight_train_recovery_01_ep0034",
+    "straight_train_recovery_01_ep0036",
+    "straight_train_recovery_01_ep0039",
+    "straight_train_recovery_01_ep0042",
+    "straight_train_recovery_01_ep0048",
+    "straight_train_recovery_01_ep0063",
+    "straight_train_recovery_01_ep0064",
+    "straight_train_recovery_01_ep0069",
+    "straight_train_recovery_01_ep0076",
+    "straight_train_recovery_01_ep0077"
+  ],
+  "skipped": {
+    "stationary_or_slow": 67,
+    "stale_telemetry": 147
+  },
+  "speed_filter": ">=5.0 km/h (no upper speed limit)",
+  "match_ms": 100.0,
+  "guard_ms": 1500.0,
+  "evaluation_limit": "Same recording session and route; episode-level diagnostic, not independent road test"
+}

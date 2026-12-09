@@ -43,6 +43,10 @@ class SteeringDataset(Dataset):
         self.root = Path(root).resolve()
         self.cfg = cfg
         self.split = split
+        self.flip_probability = cfg.get("flip_probability", 0.0) if split == "train" else 0.0
+        self.brightness_jitter = cfg.get("brightness_jitter", 0.0) if split == "train" else 0.0
+        self.shift_pixels = cfg.get("shift_pixels", 0) if split == "train" else 0
+        self.shift_steering_per_pixel = cfg.get("shift_steering_per_pixel", 0.0)
         self.road_cache = {} if cfg.get("cache_road_images") else None
         manifest = self.root / f"{split}.csv"
         with manifest.open(encoding="utf-8-sig", newline="") as stream:
@@ -115,6 +119,18 @@ class SteeringDataset(Dataset):
             if path not in self.road_cache:
                 self.road_cache[path] = load_road(path)
             road = self.road_cache[path]
+        if self.brightness_jitter:
+            gain = torch.empty(()).uniform_(1 - self.brightness_jitter, 1 + self.brightness_jitter).item()
+            road = np.clip(road.astype(np.float32) * gain, 0, 255).astype(np.uint8)
+        if self.flip_probability and torch.rand(()).item() < self.flip_probability:
+            road = np.ascontiguousarray(road[:, ::-1])
+            target = -target
+        if self.shift_pixels and torch.rand(()).item() < 0.35:
+            shift = int(torch.randint(-self.shift_pixels, self.shift_pixels + 1, ()).item())
+            columns = np.clip(np.arange(road.shape[1]) - shift, 0, road.shape[1] - 1)
+            road = road[:, columns]
+            # Moving the apparent road right calls for a positive (right) correction.
+            target += shift * self.shift_steering_per_pixel
         pixels = draw_input(road, speed, self.cfg["model"], self.cfg["band_background"], self.cfg["band_foreground"])
         x = torch.from_numpy(pixels).permute(2, 0, 1).float().div_(255.0)
         return x, torch.tensor([target], dtype=torch.float32), kind or "unknown", speed
