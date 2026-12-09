@@ -1,0 +1,1218 @@
+[d3g] telemetry UDP listening on 0.0.0.0:5015
+[d3g] telemetry stale timeout=1.0s (<=0 disables timeout)
+[d3g] AIG JSON 192.168.0.100:9998
+[d3g] AIG state UDP 192.168.0.100:9997
+[d3g] AIG reconnect interval=1.0s connect_timeout=1.0s stale_timeout=1.0s stale_reconnect_timeout=2.0s
+[d3g] serial /dev/ttyAMA1 baud=115200
+[d3g] RP2040 receives joy_x + speed_kmh; AIG receives speed_kmh for the top bar
+[d3g] connected to AIG JSON 192.168.0.100:9998
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.866 joystick_x=-0.866 send_x=-0.866 send=S,-0.866,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.869 joystick_x=-0.869 send_x=-0.869 send=S,-0.869,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.122 joystick_x=-1.122 send_x=-1.122 send=S,-1.122,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.124 joystick_x=-1.124 send_x=-1.124 send=S,-1.124,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.612 joystick_x=-0.612 send_x=-0.612 send=S,-0.612,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.096 joystick_x=-1.096 send_x=-1.096 send=S,-1.096,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.963 smooth_x=1.879 joystick_x=1.879 send_x=1.879 send=S,1.879,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=3.926 smooth_x=3.932 joystick_x=3.932 send_x=3.932 send=S,3.932,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=6.169 smooth_x=6.140 joystick_x=6.140 send_x=6.140 send=S,6.140,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=8.692 smooth_x=8.681 joystick_x=8.681 send_x=8.681 send=S,8.681,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=9.253 smooth_x=9.222 joystick_x=9.222 send_x=9.222 send=S,9.222,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=8.131 smooth_x=8.106 joystick_x=8.106 send_x=8.106 send=S,8.106,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=5.608 smooth_x=5.608 joystick_x=5.608 send_x=5.608 send=S,5.608,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=3.926 smooth_x=3.982 joystick_x=3.982 send_x=3.982 send=S,3.982,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.003 joystick_x=0.003 send_x=0.003 send=S,0.003,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=3.926 smooth_x=3.707 joystick_x=3.707 send_x=3.707 send=S,3.707,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=6.169 smooth_x=6.200 joystick_x=6.200 send_x=6.200 send=S,6.200,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=5.888 smooth_x=5.939 joystick_x=5.939 send_x=5.939 send=S,5.939,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=7.571 smooth_x=7.618 joystick_x=7.618 send_x=7.618 send=S,7.618,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-4.767 smooth_x=-4.798 joystick_x=-4.798 send_x=-4.798 send=S,-4.798,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.682 smooth_x=-1.660 joystick_x=-1.660 send_x=-1.660 send=S,-1.660,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.586 joystick_x=-0.586 send_x=-0.586 send=S,-0.586,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.818 joystick_x=-0.818 send_x=-0.818 send=S,-0.818,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.286 joystick_x=-0.286 send_x=-0.286 send=S,-0.286,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-6.449 smooth_x=-6.303 joystick_x=-6.303 send_x=-6.303 send=S,-6.303,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-3.365 smooth_x=-3.367 joystick_x=-3.367 send_x=-3.367 send=S,-3.367,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.934 joystick_x=-0.934 send_x=-0.934 send=S,-0.934,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.682 smooth_x=-1.685 joystick_x=-1.685 send_x=-1.685 send=S,-1.685,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=1.6 gain=0.600 alpha=0.900 max_step=30.000 target_x=-2.804 smooth_x=-2.804 joystick_x=-2.804 send_x=-2.804 send=S,-2.804,1.594
+
+[d3g_serial] mode=aig aig_json=OK speed=4.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,4.777
+
+[d3g_serial] mode=aig aig_json=OK speed=8.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,8.762
+
+[d3g_serial] mode=aig aig_json=OK speed=10.5 gain=0.619 alpha=0.900 max_step=30.000 target_x=-0.289 smooth_x=-0.319 joystick_x=-0.319 send_x=-0.319 send=S,-0.319,10.478
+
+[d3g_serial] mode=aig aig_json=OK speed=11.0 gain=0.639 alpha=0.900 max_step=30.000 target_x=0.298 smooth_x=0.271 joystick_x=0.271 send_x=0.271 send=S,0.271,10.964
+
+[d3g_serial] mode=aig aig_json=OK speed=11.1 gain=0.645 alpha=0.900 max_step=30.000 target_x=1.205 smooth_x=1.232 joystick_x=1.232 send_x=1.232 send=S,1.232,11.117
+
+[d3g_serial] mode=aig aig_json=OK speed=12.1 gain=0.686 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.007 joystick_x=0.007 send_x=0.007 send=S,0.007,12.149
+
+[d3g_serial] mode=aig aig_json=OK speed=14.6 gain=0.783 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,14.565
+
+[d3g_serial] mode=aig aig_json=OK speed=16.7 gain=0.867 alpha=0.900 max_step=30.000 target_x=3.242 smooth_x=3.200 joystick_x=3.200 send_x=3.200 send=S,3.200,16.679
+
+[d3g_serial] mode=aig aig_json=OK speed=19.4 gain=0.975 alpha=0.900 max_step=30.000 target_x=3.189 smooth_x=3.184 joystick_x=3.184 send_x=3.184 send=S,3.184,19.370
+
+[d3g_serial] mode=aig aig_json=OK speed=20.0 gain=0.998 alpha=0.900 max_step=30.000 target_x=1.399 smooth_x=1.441 joystick_x=1.441 send_x=1.441 send=S,1.441,19.951
+
+[d3g_serial] mode=aig aig_json=OK speed=20.2 gain=1.000 alpha=0.900 max_step=30.000 target_x=0.467 smooth_x=0.467 joystick_x=0.467 send_x=0.467 send=S,0.467,20.175
+
+[d3g_serial] mode=aig aig_json=OK speed=20.5 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,20.479
+
+[d3g_serial] mode=aig aig_json=OK speed=21.8 gain=1.003 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,21.790
+
+[d3g_serial] mode=aig aig_json=OK speed=23.0 gain=1.005 alpha=0.900 max_step=30.000 target_x=-0.939 smooth_x=-0.935 joystick_x=-0.935 send_x=-0.935 send=S,-0.935,23.018
+
+[d3g_serial] mode=aig aig_json=OK speed=24.9 gain=1.008 alpha=0.900 max_step=30.000 target_x=-0.471 smooth_x=-0.472 joystick_x=-0.472 send_x=-0.472 send=S,-0.472,24.893
+
+[d3g_serial] mode=aig aig_json=OK speed=25.4 gain=1.009 alpha=0.900 max_step=30.000 target_x=-0.943 smooth_x=-0.943 joystick_x=-0.943 send_x=-0.943 send=S,-0.943,25.448
+
+[d3g_serial] mode=aig aig_json=OK speed=25.4 gain=1.009 alpha=0.900 max_step=30.000 target_x=-0.943 smooth_x=-0.943 joystick_x=-0.943 send_x=-0.943 send=S,-0.943,25.374
+
+[d3g_serial] mode=aig aig_json=OK speed=25.1 gain=1.009 alpha=0.900 max_step=30.000 target_x=-3.771 smooth_x=-3.772 joystick_x=-3.772 send_x=-3.772 send=S,-3.772,25.108
+
+[d3g_serial] mode=aig aig_json=OK speed=24.9 gain=1.008 alpha=0.900 max_step=30.000 target_x=-4.711 smooth_x=-4.711 joystick_x=-4.711 send_x=-4.711 send=S,-4.711,24.879
+
+[d3g_serial] mode=aig aig_json=OK speed=24.5 gain=1.008 alpha=0.900 max_step=30.000 target_x=-4.238 smooth_x=-4.195 joystick_x=-4.195 send_x=-4.195 send=S,-4.195,24.542
+
+[d3g_serial] mode=aig aig_json=OK speed=24.3 gain=1.007 alpha=0.900 max_step=30.000 target_x=-3.295 smooth_x=-3.295 joystick_x=-3.295 send_x=-3.295 send=S,-3.295,24.295
+
+[d3g_serial] mode=aig aig_json=OK speed=23.6 gain=1.006 alpha=0.900 max_step=30.000 target_x=-4.231 smooth_x=-4.278 joystick_x=-4.278 send_x=-4.278 send=S,-4.278,23.573
+
+[d3g_serial] mode=aig aig_json=OK speed=20.0 gain=0.998 alpha=0.900 max_step=30.000 target_x=-3.732 smooth_x=-3.733 joystick_x=-3.733 send_x=-3.733 send=S,-3.733,19.956
+
+[d3g_serial] mode=aig aig_json=OK speed=2.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.122 joystick_x=-1.122 send_x=-1.122 send=S,-1.122,2.826
+
+[d3g_serial] mode=aig aig_json=OK speed=0.1 gain=0.600 alpha=0.900 max_step=30.000 target_x=-3.365 smooth_x=-3.334 joystick_x=-3.334 send_x=-3.334 send=S,-3.334,0.092
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.813 joystick_x=-0.813 send_x=-0.813 send=S,-0.813,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.869 joystick_x=-0.869 send_x=-0.869 send=S,-0.869,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.566 joystick_x=-0.566 send_x=-0.566 send=S,-0.566,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.252 joystick_x=-0.252 send_x=-0.252 send=S,-0.252,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,0.004
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.286 joystick_x=-0.286 send_x=-0.286 send=S,-0.286,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.255 joystick_x=-0.255 send_x=-0.255 send=S,-0.255,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.359 joystick_x=-0.359 send_x=-0.359 send=S,-0.359,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.586 joystick_x=-0.586 send_x=-0.586 send=S,-0.586,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.280 smooth_x=0.280 joystick_x=0.280 send_x=0.280 send=S,0.280,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.252 joystick_x=-0.252 send_x=-0.252 send=S,-0.252,0.001
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.890 joystick_x=-0.890 send_x=-0.890 send=S,-0.890,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.558 joystick_x=-0.558 send_x=-0.558 send=S,-0.558,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,0.000
+
+[d3g_serial] mode=aig aig_json=OK speed=0.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,0.002
+
+[d3g_serial] mode=aig aig_json=OK speed=0.3 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,0.338
+
+[d3g_serial] mode=aig aig_json=OK speed=4.3 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,4.315
+
+[d3g_serial] mode=aig aig_json=OK speed=8.4 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,8.379
+
+[d3g_serial] mode=aig aig_json=OK speed=8.9 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,8.860
+
+[d3g_serial] mode=aig aig_json=OK speed=9.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,8.989
+
+[d3g_serial] mode=aig aig_json=OK speed=9.6 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,9.568
+
+[d3g_serial] mode=aig aig_json=OK speed=12.1 gain=0.683 alpha=0.900 max_step=30.000 target_x=0.639 smooth_x=0.602 joystick_x=0.602 send_x=0.602 send=S,0.602,12.082
+
+[d3g_serial] mode=aig aig_json=OK speed=14.1 gain=0.764 alpha=0.900 max_step=30.000 target_x=1.071 smooth_x=1.074 joystick_x=1.074 send_x=1.074 send=S,1.074,14.093
+
+[d3g_serial] mode=aig aig_json=OK speed=15.9 gain=0.838 alpha=0.900 max_step=30.000 target_x=-0.783 smooth_x=-0.751 joystick_x=-0.751 send_x=-0.751 send=S,-0.751,15.944
+
+[d3g_serial] mode=aig aig_json=OK speed=16.1 gain=0.843 alpha=0.900 max_step=30.000 target_x=-1.182 smooth_x=-1.182 joystick_x=-1.182 send_x=-1.182 send=S,-1.182,16.078
+
+[d3g_serial] mode=aig aig_json=OK speed=16.3 gain=0.850 alpha=0.900 max_step=30.000 target_x=0.397 smooth_x=0.357 joystick_x=0.357 send_x=0.357 send=S,0.357,16.253
+
+[d3g_serial] mode=aig aig_json=OK speed=17.0 gain=0.878 alpha=0.900 max_step=30.000 target_x=0.410 smooth_x=0.406 joystick_x=0.406 send_x=0.406 send=S,0.406,16.959
+
+[d3g_serial] mode=aig aig_json=OK speed=19.0 gain=0.959 alpha=0.900 max_step=30.000 target_x=0.897 smooth_x=0.897 joystick_x=0.897 send_x=0.897 send=S,0.897,18.985
+
+[d3g_serial] mode=aig aig_json=OK speed=21.4 gain=1.002 alpha=0.900 max_step=30.000 target_x=0.936 smooth_x=0.936 joystick_x=0.936 send_x=0.936 send=S,0.936,21.392
+
+[d3g_serial] mode=aig aig_json=OK speed=23.1 gain=1.005 alpha=0.900 max_step=30.000 target_x=0.470 smooth_x=0.512 joystick_x=0.512 send_x=0.512 send=S,0.512,23.083
+
+[d3g_serial] mode=aig aig_json=OK speed=24.4 gain=1.007 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,24.449
+
+[d3g_serial] mode=aig aig_json=OK speed=24.6 gain=1.008 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,24.600
+
+[d3g_serial] mode=aig aig_json=OK speed=24.5 gain=1.008 alpha=0.900 max_step=30.000 target_x=0.471 smooth_x=0.471 joystick_x=0.471 send_x=0.471 send=S,0.471,24.519
+
+[d3g_serial] mode=aig aig_json=OK speed=24.4 gain=1.007 alpha=0.900 max_step=30.000 target_x=0.471 smooth_x=0.471 joystick_x=0.471 send_x=0.471 send=S,0.471,24.382
+
+[d3g_serial] mode=aig aig_json=OK speed=24.1 gain=1.007 alpha=0.900 max_step=30.000 target_x=0.471 smooth_x=0.471 joystick_x=0.471 send_x=0.471 send=S,0.471,24.112
+
+[d3g_serial] mode=aig aig_json=OK speed=23.9 gain=1.006 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.047 joystick_x=0.047 send_x=0.047 send=S,0.047,23.889
+
+[d3g_serial] mode=aig aig_json=OK speed=23.6 gain=1.006 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.047 joystick_x=0.047 send_x=0.047 send=S,0.047,23.610
+
+[d3g_serial] mode=aig aig_json=OK speed=23.5 gain=1.006 alpha=0.900 max_step=30.000 target_x=0.470 smooth_x=0.470 joystick_x=0.470 send_x=0.470 send=S,0.470,23.463
+
+[d3g_serial] mode=aig aig_json=OK speed=23.2 gain=1.005 alpha=0.900 max_step=30.000 target_x=-0.470 smooth_x=-0.469 joystick_x=-0.469 send_x=-0.469 send=S,-0.469,23.150
+
+[d3g_serial] mode=aig aig_json=OK speed=22.8 gain=1.005 alpha=0.900 max_step=30.000 target_x=-1.878 smooth_x=-1.878 joystick_x=-1.878 send_x=-1.878 send=S,-1.878,22.752
+
+[d3g_serial] mode=aig aig_json=OK speed=22.5 gain=1.004 alpha=0.900 max_step=30.000 target_x=-3.285 smooth_x=-3.285 joystick_x=-3.285 send_x=-3.285 send=S,-3.285,22.466
+
+[d3g_serial] mode=aig aig_json=OK speed=22.0 gain=1.003 alpha=0.900 max_step=30.000 target_x=-5.159 smooth_x=-5.159 joystick_x=-5.159 send_x=-5.159 send=S,-5.159,21.975
+
+[d3g_serial] mode=aig aig_json=OK speed=21.7 gain=1.003 alpha=0.900 max_step=30.000 target_x=-7.967 smooth_x=-7.920 joystick_x=-7.920 send_x=-7.920 send=S,-7.920,21.704
+
+[d3g_serial] mode=aig aig_json=OK speed=21.3 gain=1.002 alpha=0.900 max_step=30.000 target_x=-9.367 smooth_x=-9.367 joystick_x=-9.367 send_x=-9.367 send=S,-9.367,21.310
+
+[d3g_serial] mode=aig aig_json=OK speed=21.1 gain=1.002 alpha=0.900 max_step=30.000 target_x=-8.427 smooth_x=-8.428 joystick_x=-8.428 send_x=-8.428 send=S,-8.428,21.087
+
+[d3g_serial] mode=aig aig_json=OK speed=20.8 gain=1.001 alpha=0.900 max_step=30.000 target_x=-8.423 smooth_x=-8.423 joystick_x=-8.423 send_x=-8.423 send=S,-8.423,20.810
+
+[d3g_serial] mode=aig aig_json=OK speed=20.7 gain=1.001 alpha=0.900 max_step=30.000 target_x=-8.889 smooth_x=-8.851 joystick_x=-8.851 send_x=-8.851 send=S,-8.851,20.692
+
+[d3g_serial] mode=aig aig_json=OK speed=20.5 gain=1.001 alpha=0.900 max_step=30.000 target_x=-9.354 smooth_x=-9.405 joystick_x=-9.405 send_x=-9.405 send=S,-9.405,20.504
+
+[d3g_serial] mode=aig aig_json=OK speed=20.4 gain=1.001 alpha=0.900 max_step=30.000 target_x=-10.288 smooth_x=-10.288 joystick_x=-10.288 send_x=-10.288 send=S,-10.288,20.423
+
+[d3g_serial] mode=aig aig_json=OK speed=20.3 gain=1.001 alpha=0.900 max_step=30.000 target_x=-8.884 smooth_x=-8.888 joystick_x=-8.888 send_x=-8.888 send=S,-8.888,20.317
+
+[d3g_serial] mode=aig aig_json=OK speed=20.2 gain=1.000 alpha=0.900 max_step=30.000 target_x=-8.883 smooth_x=-8.934 joystick_x=-8.934 send_x=-8.934 send=S,-8.934,20.199
+
+[d3g_serial] mode=aig aig_json=OK speed=20.1 gain=1.000 alpha=0.900 max_step=30.000 target_x=-4.674 smooth_x=-4.678 joystick_x=-4.678 send_x=-4.678 send=S,-4.678,20.135
+
+[d3g_serial] mode=aig aig_json=OK speed=20.1 gain=1.000 alpha=0.900 max_step=30.000 target_x=-3.739 smooth_x=-3.739 joystick_x=-3.739 send_x=-3.739 send=S,-3.739,20.068
+
+[d3g_serial] mode=aig aig_json=OK speed=20.1 gain=1.000 alpha=0.900 max_step=30.000 target_x=-5.141 smooth_x=-5.048 joystick_x=-5.048 send_x=-5.048 send=S,-5.048,20.095
+
+[d3g_serial] mode=aig aig_json=OK speed=20.2 gain=1.000 alpha=0.900 max_step=30.000 target_x=-6.077 smooth_x=-6.031 joystick_x=-6.031 send_x=-6.031 send=S,-6.031,20.211
+
+[d3g_serial] mode=aig aig_json=OK speed=20.1 gain=1.000 alpha=0.900 max_step=30.000 target_x=-6.076 smooth_x=-6.076 joystick_x=-6.076 send_x=-6.076 send=S,-6.076,20.076
+
+[d3g_serial] mode=aig aig_json=OK speed=19.6 gain=0.985 alpha=0.900 max_step=30.000 target_x=-4.604 smooth_x=-4.655 joystick_x=-4.655 send_x=-4.655 send=S,-4.655,19.630
+
+[d3g_serial] mode=aig aig_json=OK speed=19.3 gain=0.973 alpha=0.900 max_step=30.000 target_x=9.551 smooth_x=8.279 joystick_x=8.279 send_x=8.279 send=S,8.279,19.329
+
+[d3g_serial] mode=aig aig_json=OK speed=18.9 gain=0.955 alpha=0.900 max_step=30.000 target_x=-0.446 smooth_x=-0.446 joystick_x=-0.446 send_x=-0.446 send=S,-0.446,18.865
+
+[d3g_serial] mode=aig aig_json=OK speed=18.6 gain=0.942 alpha=0.900 max_step=30.000 target_x=-0.440 smooth_x=-0.358 joystick_x=-0.358 send_x=-0.358 send=S,-0.358,18.553
+
+[d3g_serial] mode=aig aig_json=OK speed=18.2 gain=0.927 alpha=0.900 max_step=30.000 target_x=3.465 smooth_x=3.387 joystick_x=3.387 send_x=3.387 send=S,3.387,18.174
+
+[d3g_serial] mode=aig aig_json=OK speed=17.8 gain=0.911 alpha=0.900 max_step=30.000 target_x=-2.555 smooth_x=-2.883 joystick_x=-2.883 send_x=-2.883 send=S,-2.883,17.783
+
+[d3g_serial] mode=aig aig_json=OK speed=17.5 gain=0.902 alpha=0.900 max_step=30.000 target_x=-0.843 smooth_x=-0.843 joystick_x=-0.843 send_x=-0.843 send=S,-0.843,17.548
+
+[d3g_serial] mode=aig aig_json=OK speed=17.2 gain=0.888 alpha=0.900 max_step=30.000 target_x=-0.834 smooth_x=-0.834 joystick_x=-0.834 send_x=-0.834 send=S,-0.834,17.197
+
+[d3g_serial] mode=aig aig_json=OK speed=17.0 gain=0.879 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.037 joystick_x=-0.037 send_x=-0.037 send=S,-0.037,16.969
+
+[d3g_serial] mode=aig aig_json=OK speed=17.5 gain=0.902 alpha=0.900 max_step=30.000 target_x=0.422 smooth_x=0.420 joystick_x=0.420 send_x=0.420 send=S,0.420,17.549
+
+[d3g_serial] mode=aig aig_json=OK speed=18.6 gain=0.946 alpha=0.900 max_step=30.000 target_x=-0.442 smooth_x=-0.441 joystick_x=-0.441 send_x=-0.441 send=S,-0.441,18.640
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.002 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,20.935
+
+[d3g_serial] mode=aig aig_json=OK speed=22.0 gain=1.003 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.005 joystick_x=-0.005 send_x=-0.005 send=S,-0.005,21.986
+
+[d3g_serial] mode=aig aig_json=OK speed=22.0 gain=1.003 alpha=0.900 max_step=30.000 target_x=-1.876 smooth_x=-1.880 joystick_x=-1.880 send_x=-1.880 send=S,-1.880,21.993
+
+[d3g_serial] mode=aig aig_json=OK speed=21.8 gain=1.003 alpha=0.900 max_step=30.000 target_x=-2.344 smooth_x=-2.297 joystick_x=-2.297 send_x=-2.297 send=S,-2.297,21.786
+
+[d3g_serial] mode=aig aig_json=OK speed=21.5 gain=1.003 alpha=0.900 max_step=30.000 target_x=-0.937 smooth_x=-0.937 joystick_x=-0.937 send_x=-0.937 send=S,-0.937,21.516
+
+[d3g_serial] mode=aig aig_json=OK speed=22.6 gain=1.004 alpha=0.900 max_step=30.000 target_x=-0.938 smooth_x=-0.986 joystick_x=-0.986 send_x=-0.986 send=S,-0.986,22.557
+
+[d3g_serial] mode=aig aig_json=OK speed=23.2 gain=1.005 alpha=0.900 max_step=30.000 target_x=-1.879 smooth_x=-1.874 joystick_x=-1.874 send_x=-1.874 send=S,-1.874,23.188
+
+[d3g_serial] mode=aig aig_json=OK speed=24.0 gain=1.007 alpha=0.900 max_step=30.000 target_x=-2.352 smooth_x=-2.347 joystick_x=-2.347 send_x=-2.347 send=S,-2.347,24.014
+
+[d3g_serial] mode=aig aig_json=OK speed=24.1 gain=1.007 alpha=0.900 max_step=30.000 target_x=-0.941 smooth_x=-0.988 joystick_x=-0.988 send_x=-0.988 send=S,-0.988,24.069
+
+[d3g_serial] mode=aig aig_json=OK speed=24.0 gain=1.007 alpha=0.900 max_step=30.000 target_x=-2.823 smooth_x=-2.827 joystick_x=-2.827 send_x=-2.827 send=S,-2.827,23.989
+
+[d3g_serial] mode=aig aig_json=OK speed=24.3 gain=1.007 alpha=0.900 max_step=30.000 target_x=-0.471 smooth_x=-0.471 joystick_x=-0.471 send_x=-0.471 send=S,-0.471,24.300
+
+[d3g_serial] mode=aig aig_json=OK speed=25.7 gain=1.010 alpha=0.900 max_step=30.000 target_x=-0.944 smooth_x=-0.948 joystick_x=-0.948 send_x=-0.948 send=S,-0.948,25.729
+
+[d3g_serial] mode=aig aig_json=OK speed=26.9 gain=1.011 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,26.870
+
+[d3g_serial] mode=aig aig_json=OK speed=27.5 gain=1.012 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,27.467
+
+[d3g_serial] mode=aig aig_json=OK speed=27.3 gain=1.012 alpha=0.900 max_step=30.000 target_x=0.473 smooth_x=0.473 joystick_x=0.473 send_x=0.473 send=S,0.473,27.341
+
+[d3g_serial] mode=aig aig_json=OK speed=27.0 gain=1.012 alpha=0.900 max_step=30.000 target_x=0.473 smooth_x=0.473 joystick_x=0.473 send_x=0.473 send=S,0.473,27.041
+
+[d3g_serial] mode=aig aig_json=OK speed=26.8 gain=1.011 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,26.774
+
+[d3g_serial] mode=aig aig_json=OK speed=26.4 gain=1.011 alpha=0.900 max_step=30.000 target_x=-0.945 smooth_x=-0.945 joystick_x=-0.945 send_x=-0.945 send=S,-0.945,26.354
+
+[d3g_serial] mode=aig aig_json=OK speed=26.0 gain=1.010 alpha=0.900 max_step=30.000 target_x=-1.416 smooth_x=-1.412 joystick_x=-1.412 send_x=-1.412 send=S,-1.412,25.965
+
+[d3g_serial] mode=aig aig_json=OK speed=25.7 gain=1.010 alpha=0.900 max_step=30.000 target_x=-1.887 smooth_x=-1.835 joystick_x=-1.835 send_x=-1.835 send=S,-1.835,25.711
+
+[d3g_serial] mode=aig aig_json=OK speed=25.3 gain=1.009 alpha=0.900 max_step=30.000 target_x=-1.886 smooth_x=-1.886 joystick_x=-1.886 send_x=-1.886 send=S,-1.886,25.312
+
+[d3g_serial] mode=aig aig_json=OK speed=25.1 gain=1.008 alpha=0.900 max_step=30.000 target_x=-1.885 smooth_x=-1.885 joystick_x=-1.885 send_x=-1.885 send=S,-1.885,25.065
+
+[d3g_serial] mode=aig aig_json=OK speed=24.7 gain=1.008 alpha=0.900 max_step=30.000 target_x=-2.355 smooth_x=-2.355 joystick_x=-2.355 send_x=-2.355 send=S,-2.355,24.694
+
+[d3g_serial] mode=aig aig_json=OK speed=24.4 gain=1.007 alpha=0.900 max_step=30.000 target_x=-1.883 smooth_x=-1.883 joystick_x=-1.883 send_x=-1.883 send=S,-1.883,24.438
+
+[d3g_serial] mode=aig aig_json=OK speed=24.2 gain=1.007 alpha=0.900 max_step=30.000 target_x=-1.412 smooth_x=-1.365 joystick_x=-1.365 send_x=-1.365 send=S,-1.365,24.154
+
+[d3g_serial] mode=aig aig_json=OK speed=23.9 gain=1.007 alpha=0.900 max_step=30.000 target_x=-1.411 smooth_x=-1.407 joystick_x=-1.407 send_x=-1.407 send=S,-1.407,23.947
+
+[d3g_serial] mode=aig aig_json=OK speed=23.7 gain=1.006 alpha=0.900 max_step=30.000 target_x=-3.291 smooth_x=-3.245 joystick_x=-3.245 send_x=-3.245 send=S,-3.245,23.688
+
+[d3g_serial] mode=aig aig_json=OK speed=23.5 gain=1.006 alpha=0.900 max_step=30.000 target_x=-3.291 smooth_x=-3.248 joystick_x=-3.248 send_x=-3.248 send=S,-3.248,23.546
+
+[d3g_serial] mode=aig aig_json=OK speed=23.5 gain=1.006 alpha=0.900 max_step=30.000 target_x=-3.290 smooth_x=-3.290 joystick_x=-3.290 send_x=-3.290 send=S,-3.290,23.468
+
+[d3g_serial] mode=aig aig_json=OK speed=23.4 gain=1.006 alpha=0.900 max_step=30.000 target_x=-1.880 smooth_x=-1.838 joystick_x=-1.838 send_x=-1.838 send=S,-1.838,23.381
+
+[d3g_serial] mode=aig aig_json=OK speed=23.4 gain=1.006 alpha=0.900 max_step=30.000 target_x=-4.229 smooth_x=-4.234 joystick_x=-4.234 send_x=-4.234 send=S,-4.234,23.355
+
+[d3g_serial] mode=aig aig_json=OK speed=23.3 gain=1.006 alpha=0.900 max_step=30.000 target_x=-5.169 smooth_x=-5.118 joystick_x=-5.118 send_x=-5.118 send=S,-5.118,23.336
+
+[d3g_serial] mode=aig aig_json=OK speed=23.4 gain=1.006 alpha=0.900 max_step=30.000 target_x=-4.699 smooth_x=-4.704 joystick_x=-4.704 send_x=-4.704 send=S,-4.704,23.363
+
+[d3g_serial] mode=aig aig_json=OK speed=23.4 gain=1.006 alpha=0.900 max_step=30.000 target_x=-3.290 smooth_x=-3.295 joystick_x=-3.295 send_x=-3.295 send=S,-3.295,23.402
+
+[d3g_serial] mode=aig aig_json=OK speed=23.4 gain=1.006 alpha=0.900 max_step=30.000 target_x=-1.410 smooth_x=-1.410 joystick_x=-1.410 send_x=-1.410 send=S,-1.410,23.431
+
+[d3g_serial] mode=aig aig_json=OK speed=23.4 gain=1.006 alpha=0.900 max_step=30.000 target_x=-0.940 smooth_x=-0.940 joystick_x=-0.940 send_x=-0.940 send=S,-0.940,23.387
+
+[d3g_serial] mode=aig aig_json=OK speed=23.3 gain=1.005 alpha=0.900 max_step=30.000 target_x=-1.410 smooth_x=-1.405 joystick_x=-1.405 send_x=-1.405 send=S,-1.405,23.255
+
+[d3g_serial] mode=aig aig_json=OK speed=22.4 gain=1.004 alpha=0.900 max_step=30.000 target_x=-1.408 smooth_x=-1.408 joystick_x=-1.408 send_x=-1.408 send=S,-1.408,22.382
+
+[d3g_serial] mode=aig aig_json=OK speed=21.8 gain=1.003 alpha=0.900 max_step=30.000 target_x=-0.469 smooth_x=-0.469 joystick_x=-0.469 send_x=-0.469 send=S,-0.469,21.776
+
+[d3g_serial] mode=aig aig_json=OK speed=21.1 gain=1.002 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.005 joystick_x=-0.005 send_x=-0.005 send=S,-0.005,21.060
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.005 joystick_x=-0.005 send_x=-0.005 send=S,-0.005,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.468 smooth_x=-0.468 joystick_x=-0.468 send_x=-0.468 send=S,-0.468,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.468 smooth_x=-0.468 joystick_x=-0.468 send_x=-0.468 send=S,-0.468,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=41.651 smooth_x=41.599 joystick_x=41.599 send_x=41.599 send=S,41.599,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=41.183 smooth_x=41.132 joystick_x=41.132 send_x=41.132 send=S,41.132,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=37.907 smooth_x=37.916 joystick_x=37.916 send_x=37.916 send=S,37.916,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=40.247 smooth_x=40.060 joystick_x=40.060 send_x=40.060 send=S,40.060,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.468 smooth_x=0.472 joystick_x=0.472 send_x=0.472 send=S,0.472,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.468 smooth_x=0.463 joystick_x=0.463 send_x=0.463 send=S,0.463,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.468 smooth_x=0.472 joystick_x=0.472 send_x=0.472 send=S,0.472,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.468 smooth_x=0.472 joystick_x=0.472 send_x=0.472 send=S,0.472,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.468 smooth_x=0.473 joystick_x=0.473 send_x=0.473 send=S,0.473,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.936 smooth_x=0.936 joystick_x=0.936 send_x=0.936 send=S,0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=1.404 smooth_x=1.404 joystick_x=1.404 send_x=1.404 send=S,1.404,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-4.680 smooth_x=-4.678 joystick_x=-4.678 send_x=-4.678 send=S,-4.678,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.404 smooth_x=-1.445 joystick_x=-1.445 send_x=-1.445 send=S,-1.445,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.404 smooth_x=-1.404 joystick_x=-1.404 send_x=-1.404 send=S,-1.404,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.404 smooth_x=-1.404 joystick_x=-1.404 send_x=-1.404 send=S,-1.404,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.404 smooth_x=-1.404 joystick_x=-1.404 send_x=-1.404 send=S,-1.404,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.404 smooth_x=-1.404 joystick_x=-1.404 send_x=-1.404 send=S,-1.404,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.404 smooth_x=-1.404 joystick_x=-1.404 send_x=-1.404 send=S,-1.404,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.983 joystick_x=-0.983 send_x=-0.983 send=S,-0.983,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-8.424 smooth_x=-8.424 joystick_x=-8.424 send_x=-8.424 send=S,-8.424,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-4.680 smooth_x=-5.054 joystick_x=-5.054 send_x=-5.054 send=S,-5.054,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.404 smooth_x=-1.361 joystick_x=-1.361 send_x=-1.361 send=S,-1.361,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.404 smooth_x=-1.404 joystick_x=-1.404 send_x=-1.404 send=S,-1.404,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.940 joystick_x=-0.940 send_x=-0.940 send=S,-0.940,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-2.340 smooth_x=-2.386 joystick_x=-2.386 send_x=-2.386 send=S,-2.386,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-2.340 smooth_x=-2.341 joystick_x=-2.341 send_x=-2.341 send=S,-2.341,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-2.808 smooth_x=-2.724 joystick_x=-2.724 send_x=-2.724 send=S,-2.724,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-2.808 smooth_x=-2.799 joystick_x=-2.799 send_x=-2.799 send=S,-2.799,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-2.808 smooth_x=-2.762 joystick_x=-2.762 send_x=-2.762 send=S,-2.762,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-3.744 smooth_x=-3.646 joystick_x=-3.646 send_x=-3.646 send=S,-3.646,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-2.808 smooth_x=-2.762 joystick_x=-2.762 send_x=-2.762 send=S,-2.762,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.872 joystick_x=-1.872 send_x=-1.872 send=S,-1.872,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.936 smooth_x=-0.936 joystick_x=-0.936 send_x=-0.936 send=S,-0.936,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-5.148 smooth_x=-5.059 joystick_x=-5.059 send_x=-5.059 send=S,-5.059,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-5.616 smooth_x=-5.570 joystick_x=-5.570 send_x=-5.570 send=S,-5.570,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=3.276 smooth_x=3.388 joystick_x=3.388 send_x=3.388 send=S,3.388,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-6.084 smooth_x=-6.033 joystick_x=-6.033 send_x=-6.033 send=S,-6.033,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-4.212 smooth_x=-4.216 joystick_x=-4.216 send_x=-4.216 send=S,-4.216,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-3.276 smooth_x=-3.187 joystick_x=-3.187 send_x=-3.187 send=S,-3.187,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-5.148 smooth_x=-5.147 joystick_x=-5.147 send_x=-5.147 send=S,-5.147,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-7.956 smooth_x=-7.942 joystick_x=-7.942 send_x=-7.942 send=S,-7.942,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-7.020 smooth_x=-7.019 joystick_x=-7.019 send_x=-7.019 send=S,-7.019,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-5.616 smooth_x=-5.574 joystick_x=-5.574 send_x=-5.574 send=S,-5.574,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-4.680 smooth_x=-4.676 joystick_x=-4.676 send_x=-4.676 send=S,-4.676,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-3.276 smooth_x=-3.412 joystick_x=-3.412 send_x=-3.412 send=S,-3.412,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-2.808 smooth_x=-2.812 joystick_x=-2.812 send_x=-2.812 send=S,-2.812,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-2.808 smooth_x=-2.766 joystick_x=-2.766 send_x=-2.766 send=S,-2.766,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.872 smooth_x=-1.876 joystick_x=-1.876 send_x=-1.876 send=S,-1.876,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-3.276 smooth_x=-3.276 joystick_x=-3.276 send_x=-3.276 send=S,-3.276,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-3.276 smooth_x=-3.276 joystick_x=-3.276 send_x=-3.276 send=S,-3.276,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-5.148 smooth_x=-5.101 joystick_x=-5.101 send_x=-5.101 send=S,-5.101,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-6.552 smooth_x=-6.552 joystick_x=-6.552 send_x=-6.552 send=S,-6.552,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-7.020 smooth_x=-7.020 joystick_x=-7.020 send_x=-7.020 send=S,-7.020,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-1.404 smooth_x=-1.602 joystick_x=-1.602 send_x=-1.602 send=S,-1.602,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.468 smooth_x=-0.468 joystick_x=-0.468 send_x=-0.468 send=S,-0.468,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.468 smooth_x=-0.468 joystick_x=-0.468 send_x=-0.468 send=S,-0.468,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.9 gain=1.001 alpha=0.900 max_step=30.000 target_x=-0.468 smooth_x=-0.463 joystick_x=-0.463 send_x=-0.463 send=S,-0.463,20.851
+
+[d3g_serial] mode=aig aig_json=OK speed=20.6 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.046 joystick_x=-0.046 send_x=-0.046 send=S,-0.046,20.567
+
+[d3g_serial] mode=aig aig_json=OK speed=20.7 gain=1.001 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,20.740
+
+[d3g_serial] mode=aig aig_json=OK speed=21.5 gain=1.003 alpha=0.900 max_step=30.000 target_x=0.937 smooth_x=0.886 joystick_x=0.886 send_x=0.886 send=S,0.886,21.521
+
+[d3g_serial] mode=aig aig_json=OK speed=23.1 gain=1.005 alpha=0.900 max_step=30.000 target_x=5.167 smooth_x=5.058 joystick_x=5.058 send_x=5.058 send=S,5.058,23.070
+
+[d3g_serial] mode=aig aig_json=OK speed=24.6 gain=1.008 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,24.594
+
+[d3g_serial] mode=aig aig_json=OK speed=25.2 gain=1.009 alpha=0.900 max_step=30.000 target_x=-0.471 smooth_x=-0.471 joystick_x=-0.471 send_x=-0.471 send=S,-0.471,25.233
+
+[d3g_serial] mode=aig aig_json=OK speed=26.5 gain=1.011 alpha=0.900 max_step=30.000 target_x=0.472 smooth_x=0.472 joystick_x=0.472 send_x=0.472 send=S,0.472,26.503
+
+[d3g_serial] mode=aig aig_json=OK speed=27.7 gain=1.013 alpha=0.900 max_step=30.000 target_x=0.473 smooth_x=0.473 joystick_x=0.473 send_x=0.473 send=S,0.473,27.658
+
+[d3g_serial] mode=aig aig_json=OK speed=29.1 gain=1.015 alpha=0.900 max_step=30.000 target_x=-4.744 smooth_x=-4.744 joystick_x=-4.744 send_x=-4.744 send=S,-4.744,29.068
+
+[d3g_serial] mode=aig aig_json=OK speed=29.6 gain=1.016 alpha=0.900 max_step=30.000 target_x=-5.223 smooth_x=-5.223 joystick_x=-5.223 send_x=-5.223 send=S,-5.223,29.619
+
+[d3g_serial] mode=aig aig_json=OK speed=29.9 gain=1.016 alpha=0.900 max_step=30.000 target_x=-4.750 smooth_x=-4.750 joystick_x=-4.750 send_x=-4.750 send=S,-4.750,29.886
+
+[d3g_serial] mode=aig aig_json=OK speed=29.8 gain=1.016 alpha=0.900 max_step=30.000 target_x=-2.375 smooth_x=-2.475 joystick_x=-2.475 send_x=-2.475 send=S,-2.475,29.769
+
+[d3g_serial] mode=aig aig_json=OK speed=29.7 gain=1.016 alpha=0.900 max_step=30.000 target_x=-0.475 smooth_x=-0.474 joystick_x=-0.474 send_x=-0.474 send=S,-0.474,29.717
+
+[d3g_serial] mode=aig aig_json=OK speed=30.1 gain=1.017 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,30.076
+
+[d3g_serial] mode=aig aig_json=OK speed=31.2 gain=1.019 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.004 joystick_x=0.004 send_x=0.004 send=S,0.004,31.217
+
+[d3g_serial] mode=aig aig_json=OK speed=31.9 gain=1.020 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.004 joystick_x=0.004 send_x=0.004 send=S,0.004,31.887
+
+[d3g_serial] mode=aig aig_json=OK speed=32.9 gain=1.022 alpha=0.900 max_step=30.000 target_x=-0.477 smooth_x=-0.430 joystick_x=-0.430 send_x=-0.430 send=S,-0.430,32.924
+
+[d3g_serial] mode=aig aig_json=OK speed=34.1 gain=1.024 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,34.108
+
+[d3g_serial] mode=aig aig_json=OK speed=35.0 gain=1.025 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,34.974
+
+[d3g_serial] mode=aig aig_json=OK speed=36.3 gain=1.027 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,36.280
+
+[d3g_serial] mode=aig aig_json=OK speed=37.2 gain=1.029 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,37.179
+
+[d3g_serial] mode=aig aig_json=OK speed=37.8 gain=1.030 alpha=0.900 max_step=30.000 target_x=0.481 smooth_x=0.433 joystick_x=0.433 send_x=0.433 send=S,0.433,37.755
+
+[d3g_serial] mode=aig aig_json=OK speed=37.7 gain=1.030 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.004 joystick_x=0.004 send_x=0.004 send=S,0.004,37.705
+
+[d3g_serial] mode=aig aig_json=OK speed=37.5 gain=1.029 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,37.541
+
+[d3g_serial] mode=aig aig_json=OK speed=37.5 gain=1.029 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,37.456
+
+[d3g_serial] mode=aig aig_json=OK speed=37.7 gain=1.030 alpha=0.900 max_step=30.000 target_x=0.481 smooth_x=0.433 joystick_x=0.433 send_x=0.433 send=S,0.433,37.736
+
+[d3g_serial] mode=aig aig_json=OK speed=38.0 gain=1.030 alpha=0.900 max_step=30.000 target_x=0.481 smooth_x=0.481 joystick_x=0.481 send_x=0.481 send=S,0.481,37.958
+
+[d3g_serial] mode=aig aig_json=OK speed=37.8 gain=1.030 alpha=0.900 max_step=30.000 target_x=0.962 smooth_x=0.962 joystick_x=0.962 send_x=0.962 send=S,0.962,37.757
+
+[d3g_serial] mode=aig aig_json=OK speed=37.4 gain=1.029 alpha=0.900 max_step=30.000 target_x=0.962 smooth_x=0.962 joystick_x=0.962 send_x=0.962 send=S,0.962,37.418
+
+[d3g_serial] mode=aig aig_json=OK speed=37.4 gain=1.029 alpha=0.900 max_step=30.000 target_x=1.923 smooth_x=1.880 joystick_x=1.880 send_x=1.880 send=S,1.880,37.379
+
+[d3g_serial] mode=aig aig_json=OK speed=37.9 gain=1.030 alpha=0.900 max_step=30.000 target_x=1.443 smooth_x=1.395 joystick_x=1.395 send_x=1.395 send=S,1.395,37.859
+
+[d3g_serial] mode=aig aig_json=OK speed=38.4 gain=1.031 alpha=0.900 max_step=30.000 target_x=3.372 smooth_x=3.324 joystick_x=3.324 send_x=3.324 send=S,3.324,38.405
+
+[d3g_serial] mode=aig aig_json=OK speed=39.3 gain=1.032 alpha=0.900 max_step=30.000 target_x=1.447 smooth_x=1.404 joystick_x=1.404 send_x=1.404 send=S,1.404,39.317
+
+[d3g_serial] mode=aig aig_json=OK speed=39.9 gain=1.033 alpha=0.900 max_step=30.000 target_x=0.966 smooth_x=0.966 joystick_x=0.966 send_x=0.966 send=S,0.966,39.934
+
+[d3g_serial] mode=aig aig_json=OK speed=40.9 gain=1.035 alpha=0.900 max_step=30.000 target_x=0.967 smooth_x=0.967 joystick_x=0.967 send_x=0.967 send=S,0.967,40.908
+
+[d3g_serial] mode=aig aig_json=OK speed=41.2 gain=1.035 alpha=0.900 max_step=30.000 target_x=0.484 smooth_x=0.489 joystick_x=0.489 send_x=0.489 send=S,0.489,41.156
+
+[d3g_serial] mode=aig aig_json=OK speed=40.9 gain=1.035 alpha=0.900 max_step=30.000 target_x=0.484 smooth_x=0.484 joystick_x=0.484 send_x=0.484 send=S,0.484,40.948
+
+[d3g_serial] mode=aig aig_json=OK speed=40.7 gain=1.035 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,40.734
+
+[d3g_serial] mode=aig aig_json=OK speed=40.8 gain=1.035 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,40.821
+
+[d3g_serial] mode=aig aig_json=OK speed=41.6 gain=1.036 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,41.586
+
+[d3g_serial] mode=aig aig_json=OK speed=41.8 gain=1.036 alpha=0.900 max_step=30.000 target_x=0.484 smooth_x=0.436 joystick_x=0.436 send_x=0.436 send=S,0.436,41.807
+
+[d3g_serial] mode=aig aig_json=OK speed=42.1 gain=1.037 alpha=0.900 max_step=30.000 target_x=0.485 smooth_x=0.480 joystick_x=0.480 send_x=0.480 send=S,0.480,42.058
+
+[d3g_serial] mode=aig aig_json=OK speed=42.6 gain=1.038 alpha=0.900 max_step=30.000 target_x=0.485 smooth_x=0.485 joystick_x=0.485 send_x=0.485 send=S,0.485,42.634
+
+[d3g_serial] mode=aig aig_json=OK speed=43.5 gain=1.039 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.044 joystick_x=0.044 send_x=0.044 send=S,0.044,43.536
+
+[d3g_serial] mode=aig aig_json=OK speed=44.3 gain=1.041 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,44.302
+
+[d3g_serial] mode=aig aig_json=OK speed=45.3 gain=1.042 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,45.307
+
+[d3g_serial] mode=aig aig_json=OK speed=46.0 gain=1.043 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,46.005
+
+[d3g_serial] mode=aig aig_json=OK speed=47.0 gain=1.045 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.049 joystick_x=-0.049 send_x=-0.049 send=S,-0.049,47.050
+
+[d3g_serial] mode=aig aig_json=OK speed=47.7 gain=1.046 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,47.733
+
+[d3g_serial] mode=aig aig_json=OK speed=48.4 gain=1.047 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,48.371
+
+[d3g_serial] mode=aig aig_json=OK speed=48.3 gain=1.047 alpha=0.900 max_step=30.000 target_x=0.489 smooth_x=0.489 joystick_x=0.489 send_x=0.489 send=S,0.489,48.325
+
+[d3g_serial] mode=aig aig_json=OK speed=48.2 gain=1.047 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,48.186
+
+[d3g_serial] mode=aig aig_json=OK speed=48.0 gain=1.047 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.004 joystick_x=0.004 send_x=0.004 send=S,0.004,47.956
+
+[d3g_serial] mode=aig aig_json=OK speed=47.8 gain=1.046 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,47.766
+
+[d3g_serial] mode=aig aig_json=OK speed=47.5 gain=1.046 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,47.529
+
+[d3g_serial] mode=aig aig_json=OK speed=47.2 gain=1.045 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,47.232
+
+[d3g_serial] mode=aig aig_json=OK speed=42.1 gain=1.037 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,42.073
+
+[d3g_serial] mode=aig aig_json=OK speed=40.2 gain=1.034 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,40.186
+
+[d3g_serial] mode=aig aig_json=OK speed=39.2 gain=1.032 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,39.185
+
+[d3g_serial] mode=aig aig_json=OK speed=38.9 gain=1.032 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.048 joystick_x=-0.048 send_x=-0.048 send=S,-0.048,38.908
+
+[d3g_serial] mode=aig aig_json=OK speed=38.5 gain=1.031 alpha=0.900 max_step=30.000 target_x=-0.482 smooth_x=-0.438 joystick_x=-0.438 send_x=-0.438 send=S,-0.438,38.490
+
+[d3g_serial] mode=aig aig_json=OK speed=38.0 gain=1.030 alpha=0.900 max_step=30.000 target_x=-0.481 smooth_x=-0.481 joystick_x=-0.481 send_x=-0.481 send=S,-0.481,37.958
+
+[d3g_serial] mode=aig aig_json=OK speed=35.9 gain=1.026 alpha=0.900 max_step=30.000 target_x=-0.480 smooth_x=-0.480 joystick_x=-0.480 send_x=-0.480 send=S,-0.480,35.890
+
+[d3g_serial] mode=aig aig_json=OK speed=29.2 gain=1.015 alpha=0.900 max_step=30.000 target_x=-0.474 smooth_x=-0.474 joystick_x=-0.474 send_x=-0.474 send=S,-0.474,29.155
+
+[d3g_serial] mode=aig aig_json=OK speed=27.5 gain=1.012 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,27.498
+
+[d3g_serial] mode=aig aig_json=OK speed=26.8 gain=1.011 alpha=0.900 max_step=30.000 target_x=-0.473 smooth_x=-0.473 joystick_x=-0.473 send_x=-0.473 send=S,-0.473,26.821
+
+[d3g_serial] mode=aig aig_json=OK speed=26.4 gain=1.011 alpha=0.900 max_step=30.000 target_x=-0.472 smooth_x=-0.425 joystick_x=-0.425 send_x=-0.425 send=S,-0.425,26.396
+
+[d3g_serial] mode=aig aig_json=OK speed=25.8 gain=1.010 alpha=0.900 max_step=30.000 target_x=-0.472 smooth_x=-0.472 joystick_x=-0.472 send_x=-0.472 send=S,-0.472,25.811
+
+[d3g_serial] mode=aig aig_json=OK speed=25.5 gain=1.009 alpha=0.900 max_step=30.000 target_x=-0.472 smooth_x=-0.472 joystick_x=-0.472 send_x=-0.472 send=S,-0.472,25.491
+
+[d3g_serial] mode=aig aig_json=OK speed=24.9 gain=1.008 alpha=0.900 max_step=30.000 target_x=-0.471 smooth_x=-0.471 joystick_x=-0.471 send_x=-0.471 send=S,-0.471,24.925
+
+[d3g_serial] mode=aig aig_json=OK speed=24.6 gain=1.008 alpha=0.900 max_step=30.000 target_x=-0.471 smooth_x=-0.471 joystick_x=-0.471 send_x=-0.471 send=S,-0.471,24.618
+
+[d3g_serial] mode=aig aig_json=OK speed=24.0 gain=1.007 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,24.045
+
+[d3g_serial] mode=aig aig_json=OK speed=23.5 gain=1.006 alpha=0.900 max_step=30.000 target_x=6.583 smooth_x=6.625 joystick_x=6.625 send_x=6.625 send=S,6.625,23.513
+
+[d3g_serial] mode=aig aig_json=OK speed=23.1 gain=1.005 alpha=0.900 max_step=30.000 target_x=1.409 smooth_x=1.399 joystick_x=1.399 send_x=1.399 send=S,1.399,23.149
+
+[d3g_serial] mode=aig aig_json=OK speed=22.6 gain=1.004 alpha=0.900 max_step=30.000 target_x=-0.939 smooth_x=-0.892 joystick_x=-0.892 send_x=-0.892 send=S,-0.892,22.578
+
+[d3g_serial] mode=aig aig_json=OK speed=22.2 gain=1.004 alpha=0.900 max_step=30.000 target_x=-3.752 smooth_x=-3.574 joystick_x=-3.574 send_x=-3.574 send=S,-3.574,22.220
+
+[d3g_serial] mode=aig aig_json=OK speed=21.7 gain=1.003 alpha=0.900 max_step=30.000 target_x=-10.779 smooth_x=-10.650 joystick_x=-10.650 send_x=-10.650 send=S,-10.650,21.687
+
+[d3g_serial] mode=aig aig_json=OK speed=21.4 gain=1.002 alpha=0.900 max_step=30.000 target_x=-6.089 smooth_x=-6.193 joystick_x=-6.193 send_x=-6.193 send=S,-6.193,21.411
+
+[d3g_serial] mode=aig aig_json=OK speed=21.1 gain=1.002 alpha=0.900 max_step=30.000 target_x=-3.746 smooth_x=-3.783 joystick_x=-3.783 send_x=-3.783 send=S,-3.783,21.121
+
+[d3g_serial] mode=aig aig_json=OK speed=21.0 gain=1.002 alpha=0.900 max_step=30.000 target_x=-6.085 smooth_x=-6.038 joystick_x=-6.038 send_x=-6.038 send=S,-6.038,20.951
+
+[d3g_serial] mode=aig aig_json=OK speed=20.7 gain=1.001 alpha=0.900 max_step=30.000 target_x=-3.743 smooth_x=-3.747 joystick_x=-3.747 send_x=-3.747 send=S,-3.747,20.746
+
+[d3g_serial] mode=aig aig_json=OK speed=20.6 gain=1.001 alpha=0.900 max_step=30.000 target_x=-3.742 smooth_x=-3.691 joystick_x=-3.691 send_x=-3.691 send=S,-3.691,20.622
+
+[d3g_serial] mode=aig aig_json=OK speed=20.4 gain=1.001 alpha=0.900 max_step=30.000 target_x=-9.353 smooth_x=-9.301 joystick_x=-9.301 send_x=-9.301 send=S,-9.301,20.436
+
+[d3g_serial] mode=aig aig_json=OK speed=20.3 gain=1.000 alpha=0.900 max_step=30.000 target_x=-7.481 smooth_x=-7.818 joystick_x=-7.818 send_x=-7.818 send=S,-7.818,20.280
+
+[d3g_serial] mode=aig aig_json=OK speed=20.2 gain=1.000 alpha=0.900 max_step=30.000 target_x=-1.870 smooth_x=-1.880 joystick_x=-1.880 send_x=-1.880 send=S,-1.880,20.177
+
+[d3g_serial] mode=aig aig_json=OK speed=18.8 gain=0.953 alpha=0.900 max_step=30.000 target_x=-6.236 smooth_x=-6.098 joystick_x=-6.098 send_x=-6.098 send=S,-6.098,18.830
+
+[d3g_serial] mode=aig aig_json=OK speed=18.0 gain=0.919 alpha=0.900 max_step=30.000 target_x=-12.879 smooth_x=-12.832 joystick_x=-12.832 send_x=-12.832 send=S,-12.832,17.966
+
+[d3g_serial] mode=aig aig_json=OK speed=16.7 gain=0.866 alpha=0.900 max_step=30.000 target_x=-8.906 smooth_x=-8.957 joystick_x=-8.957 send_x=-8.957 send=S,-8.957,16.657
+
+[d3g_serial] mode=aig aig_json=OK speed=15.9 gain=0.835 alpha=0.900 max_step=30.000 target_x=-6.632 smooth_x=-6.667 joystick_x=-6.667 send_x=-6.667 send=S,-6.667,15.869
+
+[d3g_serial] mode=aig aig_json=OK speed=14.7 gain=0.789 alpha=0.900 max_step=30.000 target_x=-7.010 smooth_x=-6.937 joystick_x=-6.937 send_x=-6.937 send=S,-6.937,14.736
+
+[d3g_serial] mode=aig aig_json=OK speed=14.0 gain=0.762 alpha=0.900 max_step=30.000 target_x=-6.763 smooth_x=-6.765 joystick_x=-6.765 send_x=-6.765 send=S,-6.765,14.040
+
+[d3g_serial] mode=aig aig_json=OK speed=13.1 gain=0.724 alpha=0.900 max_step=30.000 target_x=-7.106 smooth_x=-7.049 joystick_x=-7.049 send_x=-7.049 send=S,-7.049,13.103
+
+[d3g_serial] mode=aig aig_json=OK speed=12.6 gain=0.702 alpha=0.900 max_step=30.000 target_x=-7.218 smooth_x=-7.221 joystick_x=-7.221 send_x=-7.221 send=S,-7.221,12.552
+
+[d3g_serial] mode=aig aig_json=OK speed=11.8 gain=0.673 alpha=0.900 max_step=30.000 target_x=-8.183 smooth_x=-8.152 joystick_x=-8.152 send_x=-8.152 send=S,-8.152,11.836
+
+[d3g_serial] mode=aig aig_json=OK speed=10.9 gain=0.637 alpha=0.900 max_step=30.000 target_x=-5.751 smooth_x=-5.754 joystick_x=-5.754 send_x=-5.754 send=S,-5.754,10.933
+
+[d3g_serial] mode=aig aig_json=OK speed=10.4 gain=0.618 alpha=0.900 max_step=30.000 target_x=-3.465 smooth_x=-3.471 joystick_x=-3.471 send_x=-3.471 send=S,-3.471,10.447
+
+[d3g_serial] mode=aig aig_json=OK speed=10.0 gain=0.600 alpha=0.900 max_step=30.000 target_x=-3.926 smooth_x=-3.927 joystick_x=-3.927 send_x=-3.927 send=S,-3.927,9.969
+
+[d3g_serial] mode=aig aig_json=OK speed=9.7 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.252 joystick_x=-0.252 send_x=-0.252 send=S,-0.252,9.749
+
+[d3g_serial] mode=aig aig_json=OK speed=9.2 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.003 joystick_x=-0.003 send_x=-0.003 send=S,-0.003,9.202
+
+[d3g_serial] mode=aig aig_json=OK speed=8.7 gain=0.600 alpha=0.900 max_step=30.000 target_x=-2.524 smooth_x=-2.531 joystick_x=-2.531 send_x=-2.531 send=S,-2.531,8.727
+
+[d3g_serial] mode=aig aig_json=OK speed=8.1 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.963 smooth_x=-1.988 joystick_x=-1.988 send_x=-1.988 send=S,-1.988,8.107
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=-0.000 joystick_x=-0.000 send_x=-0.000 send=S,-0.000,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-4.486 smooth_x=-4.483 joystick_x=-4.483 send_x=-4.483 send=S,-4.483,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=24.955 smooth_x=24.958 joystick_x=24.958 send_x=24.958 send=S,24.958,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=24.955 smooth_x=24.980 joystick_x=24.980 send_x=24.980 send=S,24.980,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=24.675 smooth_x=24.705 joystick_x=24.705 send_x=24.705 send=S,24.705,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=24.955 smooth_x=24.983 joystick_x=24.983 send_x=24.983 send=S,24.983,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=21.310 smooth_x=21.559 joystick_x=21.559 send_x=21.559 send=S,21.559,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=23.553 smooth_x=23.597 joystick_x=23.597 send_x=23.597 send=S,23.597,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=24.394 smooth_x=24.402 joystick_x=24.402 send_x=24.402 send=S,24.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=25.516 smooth_x=25.541 joystick_x=25.541 send_x=25.541 send=S,25.541,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=25.796 smooth_x=25.768 joystick_x=25.768 send_x=25.768 send=S,25.768,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=25.516 smooth_x=25.516 joystick_x=25.516 send_x=25.516 send=S,25.516,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.813 joystick_x=-0.813 send_x=-0.813 send=S,-0.813,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.838 joystick_x=-0.838 send_x=-0.838 send=S,-0.838,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.844 joystick_x=-0.844 send_x=-0.844 send=S,-0.844,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.069 joystick_x=-1.069 send_x=-1.069 send=S,-1.069,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.844 joystick_x=-0.844 send_x=-0.844 send=S,-0.844,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.402 smooth_x=-1.399 joystick_x=-1.399 send_x=-1.399 send=S,-1.399,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.150 joystick_x=-1.150 send_x=-1.150 send=S,-1.150,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.682 smooth_x=-1.657 joystick_x=-1.657 send_x=-1.657 send=S,-1.657,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.869 joystick_x=-0.869 send_x=-0.869 send=S,-0.869,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.280 smooth_x=0.280 joystick_x=0.280 send_x=0.280 send=S,0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.253 joystick_x=-0.253 send_x=-0.253 send=S,-0.253,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.280 smooth_x=0.255 joystick_x=0.255 send_x=0.255 send=S,0.255,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.280 smooth_x=0.253 joystick_x=0.253 send_x=0.253 send=S,0.253,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.524 smooth_x=2.496 joystick_x=2.496 send_x=2.496 send=S,2.496,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.963 smooth_x=1.968 joystick_x=1.968 send_x=1.968 send=S,1.968,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.124 joystick_x=1.124 send_x=1.124 send=S,1.124,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.124 joystick_x=1.124 send_x=1.124 send=S,1.124,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.121 joystick_x=1.121 send_x=1.121 send=S,1.121,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.841 smooth_x=0.839 joystick_x=0.839 send_x=0.839 send=S,0.839,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.116 joystick_x=1.116 send_x=1.116 send=S,1.116,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.561 smooth_x=0.561 joystick_x=0.561 send_x=0.561 send=S,0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.152 joystick_x=1.152 send_x=1.152 send=S,1.152,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.841 smooth_x=0.869 joystick_x=0.869 send_x=0.869 send=S,0.869,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.561 smooth_x=0.561 joystick_x=0.561 send_x=0.561 send=S,0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.003 joystick_x=0.003 send_x=0.003 send=S,0.003,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.561 smooth_x=0.586 joystick_x=0.586 send_x=0.586 send=S,0.586,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.682 smooth_x=1.682 joystick_x=1.682 send_x=1.682 send=S,1.682,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.682 smooth_x=1.683 joystick_x=1.683 send_x=1.683 send=S,1.683,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.430 joystick_x=1.430 send_x=1.430 send=S,1.430,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.682 smooth_x=1.682 joystick_x=1.682 send_x=1.682 send=S,1.682,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.280 smooth_x=0.280 joystick_x=0.280 send_x=0.280 send=S,0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.281 joystick_x=-0.281 send_x=-0.281 send=S,-0.281,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.558 joystick_x=-0.558 send_x=-0.558 send=S,-0.558,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.283 joystick_x=-0.283 send_x=-0.283 send=S,-0.283,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.839 joystick_x=-0.839 send_x=-0.839 send=S,-0.839,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.096 joystick_x=-1.096 send_x=-1.096 send=S,-1.096,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.122 joystick_x=-1.122 send_x=-1.122 send=S,-1.122,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.402 smooth_x=-1.376 joystick_x=-1.376 send_x=-1.376 send=S,-1.376,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.122 joystick_x=-1.122 send_x=-1.122 send=S,-1.122,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.558 joystick_x=-0.558 send_x=-0.558 send=S,-0.558,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.589 joystick_x=-0.589 send_x=-0.589 send=S,-0.589,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.253 joystick_x=-0.253 send_x=-0.253 send=S,-0.253,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.280 smooth_x=0.280 joystick_x=0.280 send_x=0.280 send=S,0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.280 smooth_x=0.280 joystick_x=0.280 send_x=0.280 send=S,0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.280 smooth_x=0.308 joystick_x=0.308 send_x=0.308 send=S,0.308,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.025 joystick_x=0.025 send_x=0.025 send=S,0.025,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.278 joystick_x=-0.278 send_x=-0.278 send=S,-0.278,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.804 smooth_x=2.622 joystick_x=2.622 send_x=2.622 send=S,2.622,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.121 joystick_x=-1.121 send_x=-1.121 send=S,-1.121,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.402 smooth_x=-1.399 joystick_x=-1.399 send_x=-1.399 send=S,-1.399,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.402 smooth_x=-1.402 joystick_x=-1.402 send_x=-1.402 send=S,-1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.402 smooth_x=-1.377 joystick_x=-1.377 send_x=-1.377 send=S,-1.377,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=6.729 smooth_x=6.702 joystick_x=6.702 send_x=6.702 send=S,6.702,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.963 smooth_x=1.935 joystick_x=1.935 send_x=1.935 send=S,1.935,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.243 smooth_x=2.268 joystick_x=2.268 send_x=2.268 send=S,2.268,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.524 smooth_x=2.523 joystick_x=2.523 send_x=2.523 send=S,2.523,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.402 smooth_x=-1.374 joystick_x=-1.374 send_x=-1.374 send=S,-1.374,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.122 joystick_x=-1.122 send_x=-1.122 send=S,-1.122,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.122 joystick_x=-1.122 send_x=-1.122 send=S,-1.122,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.399 joystick_x=1.399 send_x=1.399 send=S,1.399,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.000 joystick_x=0.000 send_x=0.000 send=S,0.000,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.255 joystick_x=-0.255 send_x=-0.255 send=S,-0.255,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.841 smooth_x=0.838 joystick_x=0.838 send_x=0.838 send=S,0.838,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=20.188 smooth_x=20.191 joystick_x=20.191 send_x=20.191 send=S,20.191,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=20.188 smooth_x=20.188 joystick_x=20.188 send_x=20.188 send=S,20.188,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=20.188 smooth_x=20.191 joystick_x=20.191 send_x=20.191 send=S,20.191,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=20.469 smooth_x=20.466 joystick_x=20.466 send_x=20.466 send=S,20.466,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=20.749 smooth_x=20.748 joystick_x=20.748 send_x=20.748 send=S,20.748,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=24.114 smooth_x=24.127 joystick_x=24.127 send_x=24.127 send=S,24.127,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=23.553 smooth_x=23.556 joystick_x=23.556 send_x=23.556 send=S,23.556,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=21.590 smooth_x=21.565 joystick_x=21.565 send_x=21.565 send=S,21.565,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=21.871 smooth_x=21.871 joystick_x=21.871 send_x=21.871 send=S,21.871,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.524 smooth_x=2.608 joystick_x=2.608 send_x=2.608 send=S,2.608,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.561 smooth_x=0.588 joystick_x=0.588 send_x=0.588 send=S,0.588,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.838 joystick_x=-0.838 send_x=-0.838 send=S,-0.838,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.682 smooth_x=-1.676 joystick_x=-1.676 send_x=-1.676 send=S,-1.676,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.402 smooth_x=-1.343 joystick_x=-1.343 send_x=-1.343 send=S,-1.343,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.402 smooth_x=-1.533 joystick_x=-1.533 send_x=-1.533 send=S,-1.533,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.247 joystick_x=-0.247 send_x=-0.247 send=S,-0.247,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.121 joystick_x=1.121 send_x=1.121 send=S,1.121,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.682 smooth_x=-1.735 joystick_x=-1.735 send_x=-1.735 send=S,-1.735,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.255 joystick_x=-0.255 send_x=-0.255 send=S,-0.255,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.524 smooth_x=2.433 joystick_x=2.433 send_x=2.433 send=S,2.433,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.841 smooth_x=0.841 joystick_x=0.841 send_x=0.841 send=S,0.841,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.031 joystick_x=0.031 send_x=0.031 send=S,0.031,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.283 joystick_x=-0.283 send_x=-0.283 send=S,-0.283,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-3.084 smooth_x=-2.905 joystick_x=-2.905 send_x=-2.905 send=S,-2.905,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-2.804 smooth_x=-2.829 joystick_x=-2.829 send_x=-2.829 send=S,-2.829,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-2.804 smooth_x=-2.804 joystick_x=-2.804 send_x=-2.804 send=S,-2.804,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-3.084 smooth_x=-3.057 joystick_x=-3.057 send_x=-3.057 send=S,-3.057,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-2.804 smooth_x=-2.804 joystick_x=-2.804 send_x=-2.804 send=S,-2.804,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-2.804 smooth_x=-2.804 joystick_x=-2.804 send_x=-2.804 send=S,-2.804,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.064 joystick_x=-1.064 send_x=-1.064 send=S,-1.064,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.841 smooth_x=0.867 joystick_x=0.867 send_x=0.867 send=S,0.867,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.561 smooth_x=0.561 joystick_x=0.561 send_x=0.561 send=S,0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.561 smooth_x=0.561 joystick_x=0.561 send_x=0.561 send=S,0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.561 smooth_x=0.561 joystick_x=0.561 send_x=0.561 send=S,0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.561 smooth_x=0.561 joystick_x=0.561 send_x=0.561 send=S,0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.561 smooth_x=0.561 joystick_x=0.561 send_x=0.561 send=S,0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.561 smooth_x=0.561 joystick_x=0.561 send_x=0.561 send=S,0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=6.729 smooth_x=6.729 joystick_x=6.729 send_x=6.729 send=S,6.729,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.377 joystick_x=1.377 send_x=1.377 send=S,1.377,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.149 joystick_x=1.149 send_x=1.149 send=S,1.149,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.124 joystick_x=1.124 send_x=1.124 send=S,1.124,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.122 joystick_x=1.122 send_x=1.122 send=S,1.122,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.399 joystick_x=1.399 send_x=1.399 send=S,1.399,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.682 smooth_x=1.652 joystick_x=1.652 send_x=1.652 send=S,1.652,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.963 smooth_x=1.966 joystick_x=1.966 send_x=1.966 send=S,1.966,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.963 smooth_x=1.963 joystick_x=1.963 send_x=1.963 send=S,1.963,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.963 smooth_x=1.963 joystick_x=1.963 send_x=1.963 send=S,1.963,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.963 smooth_x=1.963 joystick_x=1.963 send_x=1.963 send=S,1.963,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.121 joystick_x=-1.121 send_x=-1.121 send=S,-1.121,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.096 joystick_x=-1.096 send_x=-1.096 send=S,-1.096,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.866 joystick_x=-0.866 send_x=-0.866 send=S,-0.866,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.122 smooth_x=-1.122 joystick_x=-1.122 send_x=-1.122 send=S,-1.122,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.813 joystick_x=-0.813 send_x=-0.813 send=S,-0.813,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.839 joystick_x=-0.839 send_x=-0.839 send=S,-0.839,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.841 smooth_x=-0.841 joystick_x=-0.841 send_x=-0.841 send=S,-0.841,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.561 smooth_x=-0.561 joystick_x=-0.561 send_x=-0.561 send=S,-0.561,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.524 smooth_x=2.523 joystick_x=2.523 send_x=2.523 send=S,2.523,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.524 smooth_x=2.524 joystick_x=2.524 send_x=2.524 send=S,2.524,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.524 smooth_x=2.524 joystick_x=2.524 send_x=2.524 send=S,2.524,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.524 smooth_x=2.524 joystick_x=2.524 send_x=2.524 send=S,2.524,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.243 smooth_x=2.269 joystick_x=2.269 send_x=2.269 send=S,2.269,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.963 smooth_x=1.991 joystick_x=1.991 send_x=1.991 send=S,1.991,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.682 smooth_x=1.682 joystick_x=1.682 send_x=1.682 send=S,1.682,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.682 smooth_x=1.687 joystick_x=1.687 send_x=1.687 send=S,1.687,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.430 joystick_x=1.430 send_x=1.430 send=S,1.430,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.682 smooth_x=1.682 joystick_x=1.682 send_x=1.682 send=S,1.682,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.374 joystick_x=1.374 send_x=1.374 send=S,1.374,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.122 joystick_x=1.122 send_x=1.122 send=S,1.122,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.122 joystick_x=1.122 send_x=1.122 send=S,1.122,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-2.524 smooth_x=-2.524 joystick_x=-2.524 send_x=-2.524 send=S,-2.524,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.682 smooth_x=1.682 joystick_x=1.682 send_x=1.682 send=S,1.682,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.682 smooth_x=1.629 joystick_x=1.629 send_x=1.629 send=S,1.629,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.682 smooth_x=1.682 joystick_x=1.682 send_x=1.682 send=S,1.682,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.379 joystick_x=1.379 send_x=1.379 send=S,1.379,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.399 joystick_x=1.399 send_x=1.399 send=S,1.399,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.122 joystick_x=1.122 send_x=1.122 send=S,1.122,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.374 joystick_x=1.374 send_x=1.374 send=S,1.374,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.150 joystick_x=1.150 send_x=1.150 send=S,1.150,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.402 joystick_x=1.402 send_x=1.402 send=S,1.402,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.402 smooth_x=1.399 joystick_x=1.399 send_x=1.399 send=S,1.399,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.028 joystick_x=0.028 send_x=0.028 send=S,0.028,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.028 joystick_x=0.028 send_x=0.028 send=S,0.028,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.025 joystick_x=0.025 send_x=0.025 send=S,0.025,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.280 smooth_x=0.359 joystick_x=0.359 send_x=0.359 send=S,0.359,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=2.243 smooth_x=2.243 joystick_x=2.243 send_x=2.243 send=S,2.243,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.089 joystick_x=1.089 send_x=1.089 send=S,1.089,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.122 joystick_x=1.122 send_x=1.122 send=S,1.122,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.841 smooth_x=0.867 joystick_x=0.867 send_x=0.867 send=S,0.867,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.124 joystick_x=1.124 send_x=1.124 send=S,1.124,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.841 smooth_x=0.866 joystick_x=0.866 send_x=0.866 send=S,0.866,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=1.122 smooth_x=1.121 joystick_x=1.121 send_x=1.121 send=S,1.121,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.841 smooth_x=0.841 joystick_x=0.841 send_x=0.841 send=S,0.841,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.841 smooth_x=0.841 joystick_x=0.841 send_x=0.841 send=S,0.841,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.280 smooth_x=0.283 joystick_x=0.283 send_x=0.283 send=S,0.283,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=0.000 smooth_x=0.053 joystick_x=0.053 send_x=0.053 send=S,0.053,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-1.682 smooth_x=-1.682 joystick_x=-1.682 send_x=-1.682 send=S,-1.682,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
+
+[d3g_serial] mode=aig aig_json=OK speed=7.8 gain=0.600 alpha=0.900 max_step=30.000 target_x=-0.280 smooth_x=-0.280 joystick_x=-0.280 send_x=-0.280 send=S,-0.280,7.801
